@@ -1,54 +1,25 @@
-<h1 align="center">Hi, I'm Sumit 👋</h1>
+### Hey, I'm Sumit
 
-<p align="center">
-  <b>Backend engineer · Go · Node.js/TypeScript · Web3 & Web2</b><br/>
-  Hamirpur, India · Open to remote (worldwide) or relocation
-</p>
+Backend engineer. I build distributed systems in Go, Node.js and Rust, and spend a lot of time on the infra that keeps them running.
 
-<p align="center">
-  <a href="https://sumitdhiman.in"><img src="https://img.shields.io/badge/Portfolio-sumitdhiman.in-111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://sumitdhiman.in/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-c0392b?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
-  <a href="https://www.linkedin.com/in/sumit-dhiman-20bce091"><img src="https://img.shields.io/badge/LinkedIn-Sumit%20Dhiman-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:hello@sumitdhiman.in"><img src="https://img.shields.io/badge/Email-hello%40sumitdhiman.in-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+Most of my work has been on blockchain backends: cross-chain transaction tracking, gasless relayers, and real-time chain data pipelines. Before that I worked on high-traffic APIs and payment flows. Outside work I break my Arch setup and rebuild it.
+
+**Currently building:** **Tracelume**, self-hosted observability for OpenTelemetry logs, metrics and traces on ClickHouse, with streaming security detection.
 
 ---
 
-### About me
+#### Projects
 
-I build and run backend systems in production, mostly in Go and Node.js/TypeScript. I like owning a service end to end: designing it, shipping it, and keeping it healthy once real traffic hits.
+- [**osm**](https://github.com/lucifer1708/osm): a single binary that serves as a file manager for any S3-compatible storage (S3, R2, MinIO, Hetzner, Backblaze), with no dependencies. `Go`
+- [**SomniaStream**](https://github.com/lucifer1708/SomniaStream): streams blocks, transactions and logs in real time over SSE, backed by NATS JetStream. `Go`
+- [**evm-explorer**](https://github.com/lucifer1708/evm-explorer): a multi-chain EVM explorer that runs on plain RPC, with no indexer and no archive node. `TypeScript` `viem`
+- [**PortfolioOS**](https://github.com/lucifer1708/lucifer1708.github.io): my portfolio, built as a tiling Linux desktop with a working shell. `JS`
+- [**dotfiles**](https://github.com/lucifer1708/dotfiles) / [**lucifer-nvim**](https://github.com/lucifer1708/lucifer-nvim): my Arch and Neovim setup. `Lua`
 
-- 🧱 **Euclid Protocol** (2024–2026): designed and scaled a backend of 25+ services, including transaction tracking, a gasless relayer, a referral program, and the backend for Planet Euclid (25K+ sign-ups). Ran deployments on Kubernetes with Argo CD.
-- ⚡ **Athena**: built a REST API serving 50K+ calls a day, added Auth0 and KYC, and cut response times from 2s to 0.3s.
-- 💳 **Eumlet** (contract): built APIs for crypto and fiat payment flows on PostgreSQL and AWS KMS.
-- 🐧 Linux person at heart. I use Arch, btw.
+#### Tools
 
-### Tech I work with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go,nodejs,ts,rust,python&theme=dark" alt="Languages"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,kafka,rabbitmq,docker,kubernetes,aws,githubactions,linux,nginx&theme=dark" alt="Infra"/>
-</p>
-
-NATS · ClickHouse · Argo CD · gRPC · EVM · Cosmos
-
-### Things I've built
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**osm**](https://github.com/lucifer1708/osm) | S3 file manager in one binary with no dependencies. Works with S3, R2, MinIO, Hetzner, Backblaze and more | Go |
-| [**SomniaStream**](https://github.com/lucifer1708/SomniaStream) | Real-time blockchain data streaming (blocks, txs, logs) over HTTP and SSE | Go · NATS JetStream · go-ethereum |
-| [**evm-explorer**](https://github.com/lucifer1708/evm-explorer) | Multi-chain EVM block explorer with a terminal theme, using only RPC (no indexer, no archive node) | TypeScript · Next.js · viem · SQLite |
-| **Tracelume** *(in progress)* | Self-hosted observability for OTLP logs, metrics and traces on ClickHouse, with streaming security detection and AI triage | Rust · ClickHouse · OpenTelemetry |
-| [**PortfolioOS**](https://github.com/lucifer1708/lucifer1708.github.io) | My portfolio, built as a Hyprland-style Linux desktop with a working terminal | HTML · CSS · JS |
-
-### GitHub stats
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=lucifer1708&show_icons=true&hide_border=true&theme=github_dark&count_private=true" alt="GitHub stats"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucifer1708&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages"/>
-</p>
+<img src="https://skillicons.dev/icons?i=go,rust,ts,nodejs,postgres,redis,kafka,docker,kubernetes,aws,linux,arch,neovim&theme=dark&perline=13" alt="Go, Rust, TypeScript, Node.js, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Linux, Arch, Neovim"/>
 
 ---
 
-<p align="center"><i>Open to backend / SDE roles. The fastest way to reach me is <a href="mailto:hello@sumitdhiman.in">hello@sumitdhiman.in</a>.</i></p>
+<sub>[sumitdhiman.in](https://sumitdhiman.in) · [LinkedIn](https://www.linkedin.com/in/sumit-dhiman-20bce091) · hello@sumitdhiman.in</sub>
